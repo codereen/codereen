@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Afreen 👋
 
-<!--
-**codereen/codereen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering (Artificial Intelligence) student at Torrens University Australia, based in Sydney. I build user-focused web apps and small AI projects.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[HearSee](https://github.com/codereen/HearSeeAI)**: face recognition and speech-to-text in one web app (React, Flask, OpenCV)
+- **[WasteAI](https://github.com/codereen/waste-ai)**: in-browser waste classifier using TensorFlow.js and a live webcam
+- **[Prism Living](https://github.com/codereen/prism-living)**: AI furniture personalisation platform (React, TypeScript), in progress
+
+## Skills
+
+Python · Java · TypeScript · JavaScript · Swift · React · Flask · OpenCV · TensorFlow.js · Firebase · Git
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/afreenfsyeda)
